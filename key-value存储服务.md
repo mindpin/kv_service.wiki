@@ -3,7 +3,9 @@ key-value 存储服务旧版本API说明 https://github.com/mindpin/problems/wik
 以下是修改了认证方式的新版的说明
 
 1 用户使用该服务通过一个唯一的 token 字符串来确认身份
+
 2 用户可以进行以下几种 HTTP 请求：
+
 
 ```
 POST 请求
