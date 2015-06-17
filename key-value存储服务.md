@@ -6,6 +6,7 @@ key-value 存储服务旧版本API说明 https://github.com/mindpin/problems/wik
 
 2 用户可以进行以下几种 HTTP 请求：
 
+key-value.4ye.me
 
 ```
 POST 请求
